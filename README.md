@@ -35,10 +35,23 @@ You build fast with an AI agent. Code works, so secrets, permissions and boundar
 - **Need it:** live/client work, payments or personal data, a product other people use, automation from your terminal.
 - **Overkill:** a one-off local experiment, a personal toy. Start light, add rules as the risk grows.
 
-## How to use this repo
-1. Drop [`template/gitignore.sample`](template/gitignore.sample) into your project (merge with your existing `.gitignore`).
-2. Put [`template/agent-rulebook.md`](template/agent-rulebook.md) where your agent reads its rules — `CLAUDE.md` (Claude Code), `AGENTS.md` (Codex & others), `GEMINI.md` (Antigravity/Gemini), `.cursorrules` (Cursor). Same content, whichever file your tool reads.
-3. Run [`template/audit-checklist.md`](template/audit-checklist.md) against your live surface before you call something "done".
+## Quick start
+```bash
+# 1. download this repo
+git clone https://github.com/lvnterdem-png/caveat.git
+
+# 2. add the secret-excluding rules to your project's .gitignore
+#    (replace ~/my-project with your actual project)
+cat caveat/template/gitignore.sample >> ~/my-project/.gitignore
+
+# 3. give your agent its rulebook — copy it to the file YOUR tool reads:
+cp caveat/template/agent-rulebook.md ~/my-project/CLAUDE.md   # Claude Code
+#   or AGENTS.md (Codex) · GEMINI.md (Antigravity/Gemini) · .cursorrules (Cursor)
+
+# 4. before you ship, run the checklist against your live site
+open caveat/template/audit-checklist.md
+```
+That's it — nothing to install. Caveat is copy-paste: a `.gitignore` to merge, a rulebook your agent reads, and a checklist you run before "done". Adapt the rulebook's specifics to your project; keep the boundaries.
 
 ## License
 MIT — see [LICENSE](LICENSE). Use it, fork it, adapt it. No warranty; you own your own security.
