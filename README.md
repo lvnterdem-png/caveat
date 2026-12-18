@@ -37,21 +37,23 @@ You build fast with an AI agent. Code works, so secrets, permissions and boundar
 
 ## Quick start
 ```bash
-# 1. download this repo
-git clone https://github.com/lvnterdem-png/caveat.git
+# 1. download Caveat once (anywhere — here, your home folder)
+cd ~ && git clone https://github.com/lvnterdem-png/caveat.git
 
-# 2. add the secret-excluding rules to your project's .gitignore
-#    (replace ~/my-project with your actual project)
-cat caveat/template/gitignore.sample >> ~/my-project/.gitignore
+# 2. go into YOUR project — the ONLY line you edit with your own path
+cd ~/path/to/your-project
 
-# 3. give your agent its rulebook — copy it to the file YOUR tool reads:
-cp caveat/template/agent-rulebook.md ~/my-project/CLAUDE.md   # Claude Code
+# 3. add the secret-excluding rules to this project's .gitignore
+cat ~/caveat/template/gitignore.sample >> .gitignore
+
+# 4. give your agent its rulebook — the file YOUR tool reads
+cp ~/caveat/template/agent-rulebook.md CLAUDE.md   # Claude Code
 #   or AGENTS.md (Codex) · GEMINI.md (Antigravity/Gemini) · .cursorrules (Cursor)
 
-# 4. before you ship, run the checklist against your live site
-open caveat/template/audit-checklist.md
+# 5. before you ship, open the checklist and run it against your live site
+open ~/caveat/template/audit-checklist.md
 ```
-That's it — nothing to install. Caveat is copy-paste: a `.gitignore` to merge, a rulebook your agent reads, and a checklist you run before "done". Adapt the rulebook's specifics to your project; keep the boundaries.
+Run steps 3–5 from **inside your project** (that's why they use the current folder, no path to retype). Nothing to install — Caveat is copy-paste: a `.gitignore` to merge, a rulebook your agent reads, a checklist you run before "done". Adapt the rulebook to your project; keep the boundaries.
 
 ## License
 MIT — see [LICENSE](LICENSE). Use it, fork it, adapt it. No warranty; you own your own security.
