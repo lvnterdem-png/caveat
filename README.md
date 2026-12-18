@@ -2,6 +2,8 @@
 
 A practical rulebook for staying safe while building with an **AI coding agent** — secret hygiene, guardrails for the agent, backups, and auditing your own surface.
 
+*Version **v0.2** · updated 2026-12-18 · see [CHANGELOG](CHANGELOG.md)*
+
 > *A **caveat** is a warning, a condition attached before you proceed. This is the set of conditions a solo builder attaches to working fast with an AI agent, so speed doesn't cost you a leaked secret, a broken deploy, or an open door.*
 
 **Works with any AI coding agent** — Claude Code, Antigravity / Gemini, GPT / Codex, Cursor, and others. The rules are principles; the agent is interchangeable.
