@@ -2,7 +2,7 @@
 
 A practical rulebook for staying safe while building with an **AI coding agent** — secret hygiene, guardrails for the agent, backups, and auditing your own surface.
 
-*Version **v0.2** · updated 2026-12-18 · see [CHANGELOG](CHANGELOG.md)*
+*Version **v0.3** · updated 2026-12-20 · see [CHANGELOG](CHANGELOG.md)*
 
 > *A **caveat** is a warning, a condition attached before you proceed. This is the set of conditions a solo builder attaches to working fast with an AI agent, so speed doesn't cost you a leaked secret, a broken deploy, or an open door.*
 
@@ -56,6 +56,14 @@ cp ~/caveat/template/agent-rulebook.md CLAUDE.md   # Claude Code
 open ~/caveat/template/audit-checklist.md
 ```
 Run steps 3–5 from **inside your project** (that's why they use the current folder, no path to retype). Nothing to install — Caveat is copy-paste: a `.gitignore` to merge, a rulebook your agent reads, a checklist you run before "done". Adapt the rulebook to your project; keep the boundaries.
+
+## Use it as a Claude Code skill (auto-loads)
+If you use **Claude Code**, install the bundled skill once — then it loads itself whenever you touch secrets, deploys, a public repo, or the agent's own rules. No pasting into a rules file.
+```bash
+# from where you cloned Caveat:
+cp -r caveat/skills/caveat ~/.claude/skills/
+```
+This path is Claude-specific. On **GPT / Codex, Gemini / Antigravity, Cursor**, there is no auto-loading skill system — use the copy-paste rulebook above (step 4). Same rules, two delivery formats: the skill for Claude, the templates for everything else.
 
 ## License
 MIT — see [LICENSE](LICENSE). Use it, fork it, adapt it. No warranty; you own your own security.
